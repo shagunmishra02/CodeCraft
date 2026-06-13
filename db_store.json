@@ -1,0 +1,169 @@
+{
+  "users": [
+    {
+      "id": "mock_student_1",
+      "email": "rahul.ds@codecraft.edu",
+      "name": "Rahul Sharma",
+      "password": "password123",
+      "coins": 1450,
+      "dailyStreak": 12,
+      "lastLoginDate": "2026-06-12",
+      "badges": [
+        {
+          "id": "b_dsa",
+          "name": "DSA Warrior",
+          "description": "Cleared DSA hard level perfectly",
+          "icon": "🏅",
+          "unlockedAt": "2026-06-05T12:00:00Z"
+        },
+        {
+          "id": "b_qm",
+          "name": "Quiz Master",
+          "description": "Cleared 5+ distinct subjects",
+          "icon": "🏅",
+          "unlockedAt": "2026-06-08T15:30:00Z"
+        }
+      ],
+      "quizAttempts": [
+        {
+          "id": "att_1",
+          "subject": "DSA",
+          "difficulty": "Hard",
+          "score": 180,
+          "totalQuestions": 20,
+          "accuracy": 90,
+          "timeTaken": 540,
+          "completedAt": "2026-06-10T10:00:00Z"
+        },
+        {
+          "id": "att_2",
+          "subject": "Computer Networks",
+          "difficulty": "Medium",
+          "score": 80,
+          "totalQuestions": 15,
+          "accuracy": 53,
+          "timeTaken": 420,
+          "completedAt": "2026-06-11T14:20:00Z"
+        }
+      ],
+      "weakSubjects": [
+        "Computer Networks"
+      ],
+      "strongSubjects": [
+        "DSA"
+      ]
+    },
+    {
+      "id": "mock_student_2",
+      "email": "anamika.sql@codecraft.edu",
+      "name": "Anamika Roy",
+      "password": "password123",
+      "coins": 1820,
+      "dailyStreak": 15,
+      "lastLoginDate": "2026-06-13",
+      "badges": [
+        {
+          "id": "b_sql",
+          "name": "SQL Expert",
+          "description": "Wrote all complex SQL answers correctly",
+          "icon": "🏅",
+          "unlockedAt": "2026-06-01T09:00:00Z"
+        },
+        {
+          "id": "b_py",
+          "name": "Python Ninja",
+          "description": "Slices lists in reverse seamlessly",
+          "icon": "🏅",
+          "unlockedAt": "2026-06-07T11:15:00Z"
+        }
+      ],
+      "quizAttempts": [
+        {
+          "id": "att_3",
+          "subject": "SQL",
+          "difficulty": "Hard",
+          "score": 200,
+          "totalQuestions": 20,
+          "accuracy": 100,
+          "timeTaken": 380,
+          "completedAt": "2026-06-12T16:00:00Z"
+        },
+        {
+          "id": "att_4",
+          "subject": "Python",
+          "difficulty": "Easy",
+          "score": 100,
+          "totalQuestions": 10,
+          "accuracy": 100,
+          "timeTaken": 120,
+          "completedAt": "2026-06-12T18:00:00Z"
+        }
+      ],
+      "weakSubjects": [],
+      "strongSubjects": [
+        "SQL",
+        "Python"
+      ]
+    },
+    {
+      "id": "mock_student_3",
+      "email": "tushar.net@codecraft.edu",
+      "name": "Tushar Gupta",
+      "password": "password123",
+      "coins": 980,
+      "dailyStreak": 5,
+      "lastLoginDate": "2026-06-11",
+      "badges": [
+        {
+          "id": "b_ae",
+          "name": "AI Explorer",
+          "description": "Queried AI Tutor for concepts",
+          "icon": "🏅",
+          "unlockedAt": "2026-06-01T20:22:00Z"
+        }
+      ],
+      "quizAttempts": [
+        {
+          "id": "att_5",
+          "subject": "Operating System",
+          "difficulty": "Easy",
+          "score": 70,
+          "totalQuestions": 10,
+          "accuracy": 70,
+          "timeTaken": 210,
+          "completedAt": "2026-06-09T17:00:00Z"
+        },
+        {
+          "id": "att_6",
+          "subject": "DBMS",
+          "difficulty": "Medium",
+          "score": 90,
+          "totalQuestions": 15,
+          "accuracy": 60,
+          "timeTaken": 300,
+          "completedAt": "2026-06-10T12:00:00Z"
+        }
+      ],
+      "weakSubjects": [
+        "DBMS"
+      ],
+      "strongSubjects": [
+        "Operating System"
+      ]
+    },
+    {
+      "id": "user_ddm0n6jg6",
+      "email": "aayush2020@gmai.com",
+      "name": "Aayush",
+      "password": "123",
+      "coins": 100,
+      "dailyStreak": 1,
+      "lastLoginDate": "2026-06-13",
+      "badges": [],
+      "quizAttempts": [],
+      "weakSubjects": [],
+      "strongSubjects": []
+    }
+  ],
+  "aiUsageCounters": {}
+}

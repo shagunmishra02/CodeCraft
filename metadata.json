@@ -1,0 +1,6 @@
+{
+  "name": "CodeCraft Student Learning Platform",
+  "description": "An AI-powered personalized student learning platform with subjects including DSA, DBMS, Computer Networks, Operating Systems, and various programming languages, featuring interactive quizzes, mock/JWT auth, and tutor support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
